@@ -27,3 +27,12 @@ g++ -std=c++17 03-capstone-banking-system/bank_system.cpp -o bank.exe && ./bank.
 
 ## License
 MIT License.
+
+---
+
+## Consolidated Daily Challenges
+
+All **24** daily challenge modules for this language track (Days 1–95) have been consolidated into [`daily-challenges/`](daily-challenges/) inside this repository.
+
+- Browse the full index: [`DAILY_CHALLENGES.md`](DAILY_CHALLENGES.md)
+- Previous individual `dayXXX-*` repositories have been archived as read-only for history.
